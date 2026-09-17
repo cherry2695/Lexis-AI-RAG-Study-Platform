@@ -1,0 +1,6 @@
+{
+  "name": "Prisma",
+  "description": "Lexis AI RAG Workspace & NotebookLM Study Platform. Features dual services: High-precision RAG vector intelligence workspace and complete Google NotebookLM replica for students with 2-host audio podcasts, practice exams, flashcards, and exam study guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
