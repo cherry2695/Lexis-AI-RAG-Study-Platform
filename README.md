@@ -1,0 +1,1 @@
+# Lexis-AI-Smart-Notes-RAG-Platform
