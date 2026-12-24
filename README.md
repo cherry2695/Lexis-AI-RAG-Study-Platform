@@ -1,4 +1,4 @@
-Lexis AI - Intelligent RAG Powered Study Platform
+# Lexis AI - Intelligent RAG-Powered Study Platform
 
 <p align="center">   <strong>Transform your documents into an intelligent, interactive knowledge base.</strong> </p>
 
@@ -8,11 +8,11 @@ Lexis AI - Intelligent RAG Powered Study Platform
 
 ## 📌 Overview
 
-**Lexis AI** is an intelligent document-based study assistant designed to make learning more efficient, interactive, and accessible.
+**Lexis AI** is an intelligent document-based study assistant designed to make learning more efficient, interactive and accessible.
 
-Traditional AI chatbots often generate answers using their general training knowledge, which can lead to inaccurate or irrelevant information when students need answers specifically from their textbooks, lecture notes, and academic materials.
+Traditional AI chatbots often generate answers using their general training knowledge, which can lead to inaccurate or irrelevant information when students need answers specifically from their textbooks, lecture notes and academic materials.
 
-Lexis AI addresses this challenge through **Retrieval-Augmented Generation (RAG)**. Users can upload their learning resources, build a document-based knowledge base, and interact with their content through natural language queries.
+Lexis AI addresses this challenge through **Retrieval-Augmented Generation (RAG)**. Users can upload their learning resources, build a document-based knowledge base and interact with their content through natural language queries.
 
 Instead of relying entirely on general AI knowledge, the platform retrieves relevant information from uploaded documents and uses it to generate context-aware responses.
 
@@ -72,7 +72,7 @@ The platform also supports automated summarization, helping students understand 
 
 ## 🧠 How RAG Works
 
-Lexis AI follows a Retrieval-Augmented Generation architecture that combines document processing, semantic search, and Large Language Model (LLM) capabilities.
+Lexis AI follows a Retrieval-Augmented Generation architecture that combines document processing, semantic search and Large Language Model (LLM) capabilities.
 
 ### Document Processing Pipeline
 
