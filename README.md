@@ -1,4 +1,8 @@
+<div align="center">
+
 # Lexis AI - Intelligent RAG-Powered Study Platform
+
+</div>
 
 <p align="center">   <strong>Transform your documents into an intelligent, interactive knowledge base.</strong> </p>
 
