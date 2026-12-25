@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# Lexis-AI-Smart-Notes-RAG-Platform
-=======
 <div align="center">
 
 # Lexis AI - Intelligent RAG-Powered Study Platform
@@ -211,6 +208,34 @@ Lexis-AI-RAG-Study-Platform/
 └── README.md
 ```
 
+## 📸 Project Screenshots
+
+Explore the intuitive interface and key features of Lexis AI.
+
+### 🏠 Home Page
+
+The landing page introduces Lexis AI and its intelligent document-based learning capabilities.
+
+![Lexis AI Home Page](assets/screenshots/Home_Page.png)
+
+### 📚 Study Workspace
+
+Upload and manage your academic documents in an organized workspace.
+
+![Lexis AI Workspace](assets/screenshots/Workspace.png)
+
+### 🤖 AI Chat Assistant
+
+Interact with your uploaded documents and receive context-aware answers powered by Retrieval-Augmented Generation.
+
+![Lexis AI Chatbot](assets/screenshots/Chatbot.png)
+
+### 🎙️ AI Podcast
+
+Experience your study materials through an interactive podcast-style learning interface.
+
+![Lexis AI Podcast](assets/screenshots/Podcast.png)
+
 ## 🌐 Deployment
 
 Lexis AI is configured for deployment using Vercel.
@@ -258,12 +283,3 @@ B.Tech – Computer Science and Engineering
 - LinkedIn: [https://linkedin.com/in/amancha-chanikya/](https://linkedin.com/in/amancha-chanikya/)
 
 ---
-
-\<p align="center">
-&#x20; \<strong>Lexis AI – Learn Smarter. Understand Better. Think Deeper.\</strong>
-\</p>
-
-\<p align="center">
-&#x20; Built with ❤️ to make document-based learning intelligent and accessible.
-\</p>
->>>>>>> f71290a61489b1bd60f61fa3a3d5991810360ad3
