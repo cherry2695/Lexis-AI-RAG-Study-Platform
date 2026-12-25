@@ -1,6 +1,7 @@
 import express from 'express';
 import path from 'path';
 import { createServer as createViteServer } from 'vite';
+<<<<<<< HEAD
 import { GoogleGenAI } from '@google/genai';
 import dotenv from 'dotenv';
 
@@ -636,6 +637,13 @@ ${combinedSourceText}`;
     }
   });
 
+=======
+import app from './server/app';
+
+async function startServer() {
+  const PORT = 3000;
+
+>>>>>>> f71290a61489b1bd60f61fa3a3d5991810360ad3
   // Vite middleware for development
   if (process.env.NODE_ENV !== 'production') {
     const vite = await createViteServer({

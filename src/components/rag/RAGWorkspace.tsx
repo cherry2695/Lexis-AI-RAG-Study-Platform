@@ -30,7 +30,11 @@ const DEFAULT_SETTINGS: RAGSettings = {
   chunkSize: 500,
   chunkOverlap: 100,
   topK: 4,
+<<<<<<< HEAD
   model: 'gemini-3.8-flash',
+=======
+  model: 'gemini-3.1-flash-lite',
+>>>>>>> f71290a61489b1bd60f61fa3a3d5991810360ad3
   similarityThreshold: 0.12,
   temperature: 0.1,
   strictMode: true,
